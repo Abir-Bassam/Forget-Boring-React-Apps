@@ -1,0 +1,240 @@
+body {
+  height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+.nav2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  background-color: var(--nav-bg);
+  padding: 10px 0;
+}
+
+.Home1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 20px;
+  max-width: 600px;
+}
+
+.home2 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  align-items: center;
+  padding: 20px;
+  background-color: var(--section-bg);
+  margin: 20px;
+  border-radius: 8px;
+}
+
+.pic {
+  width: 500px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(74, 20, 140, 0.2);
+}
+
+.wid1 {
+  width: 500px;
+}
+
+.wid2 {
+  width: 120px;
+  background-color: #6a1b9a;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.wid2:hover {
+  background-color: #7b1fa2;
+}
+
+.Abo1 {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding: 20px;
+  background-color: var(--section-bg);
+  margin: 20px;
+  border-radius: 8px;
+}
+
+.Abo1 div {
+  text-align: center;
+}
+
+.Abo1 h1 {
+  font-size: 2em;
+  margin: 0;
+  color: var(--text-color);
+}
+
+.Abo1 h6 {
+  font-size: 1em;
+  color: var(--nav-bg);
+}
+
+.rowside {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  padding: 20px;
+  margin: 20px;
+  background-color: var(--section-bg);
+  border-radius: 8px;
+}
+
+.colside1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 45%;
+  text-align: center;
+  padding: 20px;
+  background-color: var(--section-bg);
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(74, 20, 140, 0.2);
+}
+
+.colside1 img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.botside {
+  width: 200px;
+  background-color: #8e24aa;
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  color: #fff;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  margin-top: 10px;
+}
+
+.botside:hover {
+  background-color: #9c27b0;
+}
+
+.footer {
+  background-color: var(--nav-bg);
+  padding: 40px 0;
+  color: #4a148c; /* تم تعديل اللون هنا ليكون بنفسجي غامق */
+}
+
+.footer h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 2.5em;
+}
+
+.footer h5 {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.footer a {
+  display: block;
+  color: #4a148c; /* تم تعديل اللون هنا ليكون بنفسجي غامق */
+  text-decoration: none;
+  margin-bottom: 5px;
+  transition: color 0.3s;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+  color: #f3e5f5;
+}
+
+
+.sidenav {
+  height: 100%;
+  width: 200px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  background-color: var(--nav-bg);
+  padding-top: 20px;
+  overflow-x: hidden;
+  transition: width 0.3s;
+}
+
+.sidenav.closed {
+  width: 60px;
+}
+
+.sidenav a {
+  padding: 10px 15px;
+  text-decoration: none;
+  font-size: 18px;
+  color: #ffffff;
+  display: block;
+  transition: background-color 0.3s;
+}
+
+.sidenav a:hover {
+  background-color: #8e24aa;
+}
+
+.sidenav-title {
+  color: #ffffff;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 1.5em;
+}
+
+.toggle-btn {
+  background-color: #8e24aa;
+  border: none;
+  color: #fff;
+  padding: 5px 10px;
+  cursor: pointer;
+  margin: 0 auto 10px;
+  display: block;
+  border-radius: 4px;
+}
+
+:root {
+  --bg-color: #f5f3ff;
+  --text-color: #4a148c;
+  --nav-bg: #6a1b9a;
+  --section-bg: #ede7f6;
+}
+
+body.dark-mode {
+  --bg-color: #121212;
+  --text-color: #e0e0e0;
+  --nav-bg: #333333;
+  --section-bg: #212121;
+}
+
+.nav2 {
+  background-color: var(--nav-bg);
+}
+
+.Home1, .home2, .Abo1, .rowside, .colside1, .footer {
+  background-color: var(--section-bg);
+}
+
+.row{
+  margin: 40px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+}
